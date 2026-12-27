@@ -16,7 +16,6 @@ POLAND
 //City Tags
 ["346,244","City","Górzyce","0"]
 Ognisty Las
-["-161,577","Village","BOBRÓW","0.11"]
 //
 ["-81,459","City","Ognisty Las","0"]
 
@@ -26,11 +25,12 @@ Ognisty Las
 ["-68,810","Town","Palidąb","0.06"]
 ["577,884","Town","Kwaśniewice","0.11"]
 ["306,1068","Village","Wieś Malawska","0.11"]
+["-285,622","Village","Mikołeska","0.11"]
 GERMANY
 //Expressways
 ["-738,670","Blue","2","0.06"]
 //City Tags
-["-285,622","Village","Nikolausville","0.11"]
+
 CROATIA
 //Expressways
 ["1001,4791","Green","A1","0.06"]
