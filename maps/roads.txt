@@ -143,15 +143,10 @@ Croatia
 //National Roads
 ["1111,4792","1111,4900","National","Two"]
 //BORDERS
-Republika Nadmorska/Czechy
+Polska/Czechy
 ["100,1138","900,1138","Border"]
-Rep. Nad./Niemcy
-["-255,703","-255,524","Border"]
-["-255,524","-265,525","Border"]
-["-265,525","-283,519","Border"]
-["-283,519","-295,517","Border"]
-["-295,517","-317,519","Border"]
-["-317,519","-350,512","Border"]
+Polska/Niemcy
+["-350,512", "-334,551", "Border"]
 ["-350,512","-361,506","Border"]
 ["-361,506","-363,499","Border"]
 ["-363,499","-362,488","Border"]
