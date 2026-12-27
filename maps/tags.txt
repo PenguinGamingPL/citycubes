@@ -18,8 +18,8 @@ Ognisty Las
 //
 ["-81,459","City","Ognisty Las","0"]
 
-["-277,476","Village","Warszawka","0.11"]
-["-310,408","Village","Niepołomice","0.11"]
+["-277,476","Village","Warszawka","0.26"]
+["-310,408","Village","Niepołomice","0.26"]
 ["182,802","Town","Piastów","0.11"]
 ["-68,810","Town","Palidąb","0.06"]
 ["577,884","Town","Kwaśniewice","0.06"]
