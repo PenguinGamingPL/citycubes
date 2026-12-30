@@ -1,6 +1,9 @@
 tags.txt
 
 POLAND
+AIRPORTS:
+["-515,-238", "Town", "Lotnisko\nGórzyce - Ognisty Las", "0.26"]
+
 //Regional Roads
 ["-257,586","Yellow","100","0.26"]
 
@@ -14,9 +17,8 @@ POLAND
 ["-170,670","Red","A2","0.06"]
 //City Tags
 ["346,244","City","Górzyce","0"]
-Ognisty Las
-//
 ["-81,459","City","Ognisty Las","0"]
+["759,-1543", "City", "Wierzbin", "0"]
 
 ["-277,476","Village","Warszawka","0.26"]
 ["-310,408","Village","Niepołomice","0.26"]
@@ -27,6 +29,9 @@ Ognisty Las
 ["-555,413", "Town", "Polanice", "0.11"]
 ["306,1068","Village","Wieś Malawska","0.11"]
 ["-285,622","Village","Mikołeska","0.11"]
+["712,-92", "Village", "Solno Małe", "0.11"]
+["942,14", "Village", "Solno Wielkie", "0.06"]
+["1183,-99", "Village", "Krynice", "0.11"]
 GERMANY
 //Expressways
 ["-738,670","Blue","2","0.06"]
@@ -35,3 +40,9 @@ GERMANY
 CROATIA
 //Expressways
 ["1001,4791","Green","A1","0.06"]
+
+BELARUS
+["5028,-1852", "Village", "Kuraszewo\nКурасзеwо", "0.06"]
+
+A1:
+["5368,-1957", "Green", "A-1", "0.06"]
